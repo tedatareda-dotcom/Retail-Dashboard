@@ -14,7 +14,7 @@ st.set_page_config(page_title="Retail BI Dashboard", page_icon="📊", layout="w
 # ==============================
 # Load Dataset
 # ==============================
-DATA_PATH = Path(__file__).parent / "data" / "Superstore sales dataset.csv"
+DATA_PATH = Path(__file__).parent / "Superstore sales dataset.csv"
 
 
 @st.cache_data
